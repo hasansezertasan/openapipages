@@ -39,7 +39,7 @@ indent_size = 2
 [.all-contributorsrc]
 indent_size = 2
 
-# `.secrets.baseline` is JSON but has no `.json` extension, so it needs its own
+# `.config/.secrets.baseline` is JSON but has no `.json` extension, so it needs its own
 # stanza to inherit the 2-space convention detect-secrets writes (the stanza is
 # inert when the file is absent). Only present when the detect-secrets gate is on.
 [.secrets.baseline]
