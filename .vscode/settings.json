@@ -1,4 +1,5 @@
 {
+<<<<<<< before updating
     "python.defaultInterpreterPath": "./.venv/bin/python",
     "python.terminal.activateEnvironment": true,
     "python.linting.enabled": true,
@@ -61,4 +62,7 @@
     },
     "python.envFile": "${workspaceFolder}/.env",
     "python.terminal.activateEnvInCurrentTerminal": true
+=======
+  "evenBetterToml.taplo.configFile.path": ".config/.taplo.toml"
+>>>>>>> after updating
 }
