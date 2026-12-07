@@ -64,7 +64,7 @@ hooks = [
 
 [[repos]]
 repo = "https://github.com/astral-sh/uv-pre-commit"
-rev = "0.13.10"
+rev = "0.13.13"
 hooks = [{ id = "uv-lock" }]
 
 # Runs before ruff so any `__all__` it inserts is sorted/formatted in the same pass.
@@ -138,7 +138,7 @@ hooks = [{ id = "vulture", pass_filenames = false, args = ["src", "tests"] }]
 
 [[repos]]
 repo = "https://github.com/crate-ci/typos"
-rev = "v1.52.2"
+rev = "v1.53.0"
 hooks = [{ id = "typos" }]
 
 # validate-pyproject checks pyproject.toml against its schema. The upstream hook
