@@ -195,15 +195,10 @@ hooks = [{ id = "yamllint", exclude = "^\\.copier-answers\\.yml$", args = ["-c",
 
 [[repos]]
 repo = "https://github.com/DavidAnson/markdownlint-cli2"
-<<<<<<< before updating
 rev = "v0.24.2"
-hooks = [{ id = "markdownlint-cli2" }]
-=======
-rev = "v0.23.3"
 # The config lives in `.config/`, which markdownlint-cli2 never searches, so
 # the hook passes it explicitly. Its `extends` resolves relative to that file.
 hooks = [{ id = "markdownlint-cli2", args = ["--config", ".config/.markdownlint-cli2.jsonc"] }]
->>>>>>> after updating
 
 # shellcheck lints standalone shell scripts a project adds later (workflow
 # `run:` blocks are already shellchecked by actionlint). Delivered via the
