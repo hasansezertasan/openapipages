@@ -17,7 +17,7 @@ python = "{{ get_env(name='PYTHON_VERSION', default=read_file(path=config_root ~
 # backend (Renovate-tracked) and invoked as `mise exec -- cobo` by the
 # gitignore-check task and the gitignore-drift.yml workflow. 0.4.0+ ships the
 # `--eol` policy the block was sealed with.
-"pipx:cobo" = "0.6.0"
+"pipx:cobo" = "0.6.1"
 
 [tasks.install]
 description = "Install dependencies"
