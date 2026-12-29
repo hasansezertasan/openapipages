@@ -60,5 +60,6 @@
         }
     },
     "python.envFile": "${workspaceFolder}/.env",
-    "python.terminal.activateEnvInCurrentTerminal": true
+    "python.terminal.activateEnvInCurrentTerminal": true,
+    "evenBetterToml.taplo.configFile.path": ".config/.taplo.toml"
 }

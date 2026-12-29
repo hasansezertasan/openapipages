@@ -585,24 +585,33 @@ commands = [
   [
     "lint-imports",
   ],
+  # taplo only auto-discovers `.taplo.toml` at the root, so both passes name
+  # `.config/.taplo.toml` explicitly.
   [
     "taplo",
     "lint",
+    "--config",
+    ".config/.taplo.toml",
     "*.toml",
+    ".config/*.toml",
   ],
   # A strict `--check` gate, not fix mode: a generated file that taplo would
   # rewrite fails its own CI on first push.
-  # `.taplo.toml` disables array auto expand/collapse so the shipped layout is
-  # the canonical one regardless of which components are enabled. The `*.toml`
-  # glob is non-recursive, so it scopes taplo to this project's own root TOML
-  # (pyproject/prek/mise/taplo) without walking vendored `.tox`/`.venv`/
-  # site-packages trees — no `.taplo.toml` exclude config needed.
+  # `.config/.taplo.toml` disables array auto expand/collapse so the shipped
+  # layout is the canonical one regardless of which components are enabled. The
+  # `*.toml` and `.config/*.toml` globs are non-recursive, so they scope taplo to
+  # this project's own TOML (pyproject/prek/cobo.lock at the root, mise/taplo in
+  # `.config/`) without walking vendored `.tox`/`.venv`/site-packages trees — no
+  # exclude config needed.
   [
     "taplo",
     "format",
+    "--config",
+    ".config/.taplo.toml",
     "--check",
     "--diff",
     "*.toml",
+    ".config/*.toml",
   ],
   [
     "typos",
@@ -610,6 +619,8 @@ commands = [
   ],
   [
     "ec",
+    "-config",
+    ".config/.editorconfig-checker.json",
   ],
   # Collects (does not run) the suite and flags fixtures that are never used --
   # cheap, deterministic, and a natural fit next to the other whole-program
